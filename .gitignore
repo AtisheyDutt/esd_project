@@ -1,0 +1,26 @@
+# Spring Boot
+target/
+*.class
+*.jar
+
+# React
+node_modules/
+dist/
+npm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+.idea/
+
